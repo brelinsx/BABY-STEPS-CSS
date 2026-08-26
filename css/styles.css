@@ -1,0 +1,187 @@
+/* ACTIVIDAD 1 - HTML5 y CSS3 */
+*{
+  box-sizing: border-box;
+}
+body {
+    max-width: 900px;
+    margin: 0 auto;
+    font-family: serif;
+    padding: 20px;
+}
+header h1 {
+    text-align: center;
+    font-family: sans-serif;
+    font-weight: 900;
+}
+
+section h2 {
+    background-color: gray;
+    color: #000;
+    padding: 8px 12px;
+    margin: 30px 0 15px 0;
+    font-family: sans-serif;
+    font-size: 28px;
+}
+
+figure {
+    float: left;
+    margin: 0 20px 10px 0;
+    width: 160px;
+}
+figure img {
+    width: 100%;
+    display: block;
+}
+
+section {
+    overflow: auto;
+}
+
+section p {
+    text-align: justify;
+    line-height: 1.5;
+}
+
+/* ACTIVIDAD 2 - COLORES DE LETRAS */
+
+#titulo-colores, #titulo-colores-fondo {
+  background: none;
+  text-align: center;
+  color: #0f172a;
+  font-weight: 800;
+}
+
+.colores {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px 24px;
+}
+
+.colores li {
+    font-weight: 600;
+}
+
+.colores li:nth-child(1)  { color: #64748b; } 
+.colores li:nth-child(2)  { color: #78716c; }
+.colores li:nth-child(3)  { color: #d97706; }
+.colores li:nth-child(4)  { color: #15803d; }
+.colores li:nth-child(5)  { color: #0891b2; }
+.colores li:nth-child(6)  { color: #dc2626; }
+.colores li:nth-child(7)  { color: #eab308; }
+.colores li:nth-child(8)  { color: #059669; }
+.colores li:nth-child(9)  { color: #0ea5e9; }
+.colores li:nth-child(10) { color: #ea580c; }
+.colores li:nth-child(11) { color: #65a30d; }
+.colores li:nth-child(12) { color: #0d9488; }
+.colores li:nth-child(13) { color: #c026d3; }
+.colores li:nth-child(14) { color: #db2777; }
+.colores li:nth-child(15) { color: #f43f5e; }
+.colores li:nth-child(16) { color: #334155; }
+.colores li:nth-child(17) { color: #9333ea; }
+.colores li:nth-child(18) { color: #7c3aed; }
+.colores li:nth-child(19) { color: #4f46e5; }
+.colores li:nth-child(20) { color: #2563eb; }
+
+#titulo-colores {
+    background: none;
+    text-align: center;
+    color: #0f172a;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* ACTIVIDAD 3 - COLORES DE FONDO */
+
+.colores-fondo {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+}
+
+.colores-fondo li {
+    padding: 12px;
+    color: white;
+    font-weight: 600;
+}
+
+.colores-fondo li:nth-child(1)  { grid-column: 1 / -1; background: #1e293b; }
+.colores-fondo li:nth-child(2)  { background: #475569; }
+.colores-fondo li:nth-child(3)  { background: #78716c; }
+.colores-fondo li:nth-child(4)  { background: #92400e; }
+.colores-fondo li:nth-child(5)  { background: #14532d; }
+.colores-fondo li:nth-child(6)  { background: #262626; }
+.colores-fondo li:nth-child(7)  { background: #dc2626; }
+.colores-fondo li:nth-child(8)  { background: #eab308; }
+.colores-fondo li:nth-child(9)  { background: #065f46; }
+.colores-fondo li:nth-child(10) { background: #44403c; }
+.colores-fondo li:nth-child(11) { background: #9a3412; }
+.colores-fondo li:nth-child(12) { background: #3f6212; }
+.colores-fondo li:nth-child(13) { background: #134e4a; }
+.colores-fondo li:nth-child(14) { background: #86198f; }
+.colores-fondo li:nth-child(15) { background: #9d174d; }
+.colores-fondo li:nth-child(16) { grid-column: span 2; background: #be123c; }
+.colores-fondo li:nth-child(17) { background: #6b21a8; }
+.colores-fondo li:nth-child(18) { background: #5b21b6; }
+.colores-fondo li:nth-child(19) { background: #3730a3; }
+.colores-fondo li:nth-child(20) { background: #1e40af; }
+.colores-fondo li:nth-child(21) { grid-column: span 2; background: #0284c7; }
+.colores-fondo li:nth-child(22) { grid-column: span 2; background: #155e75; }
+
+/* ACTIVIDAD 4 - COLORES */
+
+.paleta {
+    list-style: none;
+    padding: 12px;
+    display: grid;
+    border-radius: 6px;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+    max-width: 600px;
+    background: #020617;
+}
+
+.paleta li {
+    aspect-ratio: 1 /1;
+    border-radius: 4px;
+}
+
+.paleta li:nth-child(1)  { background: #8b93ff; }
+.paleta li:nth-child(2)  { background: #9b8fff; }
+.paleta li:nth-child(3)  { background: #b18cff; }
+.paleta li:nth-child(4)  { background: #d39cf2; }
+.paleta li:nth-child(5)  { background: #ea8fb5; }
+.paleta li:nth-child(6)  { background: #f78d8d; }
+.paleta li:nth-child(7)  { background: #6b7cff; }
+.paleta li:nth-child(8)  { background: #7d6eff; }
+.paleta li:nth-child(9)  { background: #8c5eff; }
+.paleta li:nth-child(10) { background: #c054e3; }
+.paleta li:nth-child(11) { background: #e85d8f; }
+.paleta li:nth-child(12) { background: #ff4d4d; }
+.paleta li:nth-child(13) { background: #5a6af0; }
+.paleta li:nth-child(14) { background: #6e4de6; }
+.paleta li:nth-child(15) { background: #7c3fd6; }
+.paleta li:nth-child(16) { background: #a92ec7; }
+.paleta li:nth-child(17) { background: #d12f6f; }
+.paleta li:nth-child(18) { background: #e82c2c; }
+.paleta li:nth-child(19) { background: #4a5ad1; }
+.paleta li:nth-child(20) { background: #5a3fc2; }
+.paleta li:nth-child(21) { background: #6b2fb8; }
+.paleta li:nth-child(22) { background: #8f2aa8; }
+.paleta li:nth-child(23) { background: #b8265c; }
+.paleta li:nth-child(24) { background: #c9242e; }
+.paleta li:nth-child(25) { background: #3a46a8; }
+.paleta li:nth-child(26) { background: #4a329e; }
+.paleta li:nth-child(27) { background: #5c2a9e; }
+.paleta li:nth-child(28) { background: #7a2a84; }
+.paleta li:nth-child(29) { background: #9e244a; }
+.paleta li:nth-child(30) { background: #a81e2e; }
+.paleta li:nth-child(31) { background: #2f3560; }
+.paleta li:nth-child(32) { background: #3d2f70; }
+.paleta li:nth-child(33) { background: #4a2a65; }
+.paleta li:nth-child(34) { background: #5c2a54; }
+.paleta li:nth-child(35) { background: #6e2a3d; }
+.paleta li:nth-child(36) { background: #7e1e2d; }
